@@ -1,0 +1,58 @@
+/* ================================
+   APP CONTAINER
+================================ */
+
+.container {
+    padding: 30px;
+    font-family: inherit; /* Use global font from index.css */
+}
+
+/* ================================
+   BUTTONS
+================================ */
+
+button {
+    padding: 10px 16px;
+    margin: 8px;
+    background: #1976d2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #125ea7;
+}
+
+/* ================================
+   TABLE STYLES
+================================ */
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+th,
+td {
+    border-bottom: 1px solid #eee;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #f1f3f5;
+    font-weight: 600;
+}
+
+tr:hover {
+    background: #f9fafb;
+}
